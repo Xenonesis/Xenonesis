@@ -1,21 +1,21 @@
 {
   "username": "Xenonesis",
-  "generated_at": "2026-11-28T11:38:56Z",
+  "generated_at": "2026-11-29T11:49:54Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 9072,
-  "active_days": 348,
-  "avg_per_active_day": 26.1,
+  "total_contributions": 8946,
+  "active_days": 342,
+  "avg_per_active_day": 26.2,
   "current_streak": {
-    "length": 18,
+    "length": 19,
     "start": "2026-11-11",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "longest_streak": {
-    "length": 92,
-    "start": "2025-11-23",
+    "length": 85,
+    "start": "2025-11-30",
     "end": "2026-02-22"
   },
   "best_day": {
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 151
+      "total": 6
     },
     {
       "month": "2025-12",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 284
+      "total": 303
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 27
-    },
-    {
-      "date": "2025-11-24",
-      "count": 3
-    },
-    {
-      "date": "2025-11-25",
-      "count": 7
-    },
-    {
-      "date": "2025-11-26",
-      "count": 19
-    },
-    {
-      "date": "2025-11-27",
-      "count": 32
-    },
-    {
-      "date": "2025-11-28",
-      "count": 20
-    },
-    {
-      "date": "2025-11-29",
-      "count": 37
-    },
     {
       "date": "2025-11-30",
       "count": 6
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-11-28",
-      "count": 5
+      "count": 18
+    },
+    {
+      "date": "2026-11-29",
+      "count": 6
     }
   ]
 }
