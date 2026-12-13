@@ -1,17 +1,17 @@
 {
   "username": "Xenonesis",
-  "generated_at": "2026-12-12T17:59:59Z",
+  "generated_at": "2026-12-13T17:29:28Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 7380,
-  "active_days": 346,
-  "avg_per_active_day": 21.3,
+  "total_contributions": 5677,
+  "active_days": 340,
+  "avg_per_active_day": 16.7,
   "current_streak": {
-    "length": 6,
+    "length": 7,
     "start": "2026-12-07",
-    "end": "2026-12-12"
+    "end": "2026-12-13"
   },
   "longest_streak": {
     "length": 81,
@@ -19,13 +19,13 @@
     "end": "2026-10-02"
   },
   "best_day": {
-    "date": "2025-12-09",
-    "count": 270
+    "date": "2026-06-09",
+    "count": 116
   },
   "monthly": [
     {
       "month": "2025-12",
-      "total": 2048
+      "total": 314
     },
     {
       "month": "2026-01",
@@ -53,7 +53,7 @@
     },
     {
       "month": "2026-07",
-      "total": 481
+      "total": 480
     },
     {
       "month": "2026-08",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 106
+      "total": 138
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 247
-    },
-    {
-      "date": "2025-12-08",
-      "count": 266
-    },
-    {
-      "date": "2025-12-09",
-      "count": 270
-    },
-    {
-      "date": "2025-12-10",
-      "count": 269
-    },
-    {
-      "date": "2025-12-11",
-      "count": 256
-    },
-    {
-      "date": "2025-12-12",
-      "count": 227
-    },
-    {
-      "date": "2025-12-13",
-      "count": 199
-    },
     {
       "date": "2025-12-14",
       "count": 31
@@ -967,7 +939,7 @@
     },
     {
       "date": "2026-07-17",
-      "count": 4
+      "count": 3
     },
     {
       "date": "2026-07-18",
@@ -1555,11 +1527,15 @@
     },
     {
       "date": "2026-12-11",
-      "count": 8
+      "count": 9
     },
     {
       "date": "2026-12-12",
-      "count": 2
+      "count": 6
+    },
+    {
+      "date": "2026-12-13",
+      "count": 27
     }
   ]
 }
